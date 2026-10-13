@@ -545,5 +545,18 @@ A value closer to `1` means the vectors point in a more similar direction.
 The recommendation system uses this score to rank products **within the appropriate candidate group**.
 
 ---
+<img width="1900" height="907" alt="Screenshot 2026-09-10 185808" src="https://github.com/user-attachments/assets/c2cf84b5-4c3e-49e8-b2ee-befd47bacc4b" />
+
+<img width="1902" height="915" alt="Screenshot 2026-09-10 185735" src="https://github.com/user-attachments/assets/044c7254-f9c1-4916-b394-fe0fdd9d2bbf" />
+
+<img width="1377" height="916" alt="Screenshot 2026-09-10 185844" src="https://github.com/user-attachments/assets/14ab5547-9932-435a-9e2d-92a75afa228e" />
+
+
+<img width="1446" height="897" alt="Screenshot 2026-09-10 185952" src="https://github.com/user-attachments/assets/c006b67f-1bbc-409c-bdaf-14fe9032468c" />
+
+<img width="1897" height="917" alt="Screenshot 2026-09-10 190117" src="https://github.com/user-attachments/assets/aa2e6137-c741-465f-8847-fc64d9d78e0a" />
+
+
+```
 **Mira is a full-stack women's e-commerce platform built with React, Spring Boot, MySQL, and a Python-based TF-IDF recommendation service that provides personalized, subcategory-aware product recommendations based on user interactions.**
 
